@@ -1,0 +1,59 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    margin: 20px;
+    color: #333;
+}
+
+h1,
+h2 {
+    text-align: center;
+    color: #2b2d42;
+}
+
+section {
+    background: #fff;
+    padding: 15px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+}
+
+input,
+select,
+button {
+    margin: 5px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.book-item {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
+
+.book-item:last-child {
+    border-bottom: none;
+}
+
+.book-item span {
+    display: inline-block;
+    width: 150px;
+}
+
+#cartItems li {
+    padding: 5px;
+    border-bottom: 1px solid #ddd;
+}
